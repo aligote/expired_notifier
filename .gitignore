@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.env
+.venv/
+venv/
+*.log
+*.pid
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project specific (твои ненужные на боевом)
+temp/
+test_requests/
+unused/
+texts/
+*.http
+*.dump
+*.sql
+backup_*.sql
+*.appimage
+grep/
+pg/
+serv_configs/
+speedtest-cli/
+telegram_ids.txt
+
+# Secrets
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
+delete_now.py
